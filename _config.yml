@@ -1,0 +1,6 @@
+title: "Machine Learning Books: The Best ML, Deep Learning and LLM Books by Level (2027 Guide)"
+description: "The best machine learning, deep learning and LLM books, free and paid, sorted by level from beginner to research. Reading paths for ML engineers, AI engineers and researchers, with who each book is for."
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
